@@ -108,7 +108,7 @@ docker logs videoapp-container
 
 This README gives you the commands, but if you want to understand *why* these errors happen and see my complete debugging journey (including the 4-hour authentication nightmare), check out my detailed blog post:
 
-**[Docker to AWS ECR: A Developer's Battle with Authentication Errors and How I Finally Won](your-blog-link)**
+**[Docker to AWS ECR: A Developer's Battle with Authentication Errors and How I Finally Won](https://muhammadhabib.vercel.app/blog/docker-to-aws-ecr-deployment)**
 
 The blog covers:
 - The complete step-by-step process with real error messages
